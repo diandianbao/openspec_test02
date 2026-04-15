@@ -1,0 +1,24 @@
+spring:
+  application:
+    name: observable-service
+  
+  datasource:
+    url: jdbc:postgresql://localhost:5432/test_db
+    username: test
+    password: test
+    driver-class-name: org.postgresql.Driver
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+  global-config:
+    db-config:
+      id-type: assign_id
+
+server:
+  port: 8082
+
+logging:
+  level:
+    root: WARN
+    com.aiplatform.observable: DEBUG
